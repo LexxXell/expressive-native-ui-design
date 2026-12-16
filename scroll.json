@@ -6,7 +6,7 @@
   "title": "Expressive Native UI Design",
   "description": "Design, build, inspect and measure an expressive native desktop interface: a living interactive scene with light, type and motion that stays usable and draws nothing while hidden.",
   "authors": [
-    "Patternity"
+    "LexxXell"
   ],
   "license": "MIT",
   "type": "Implementation",
@@ -70,6 +70,7 @@
   "evidence": [
     { "path": "evidence/CLAIMS.md", "level": "inspection" },
     { "path": "evidence/EXAMPLE.md", "level": "real-environment" },
+    { "path": "evidence/PROVENANCE.md", "level": "inspection" },
     { "path": "references/CASE_STUDY.md", "level": "real-environment" }
   ]
 }
