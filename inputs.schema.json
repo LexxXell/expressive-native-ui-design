@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Inputs for the redesign of a native interface",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["purpose", "sourceDirectory", "acceptedBy"],
+  "properties": {
+    "purpose": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What the application is for, in one sentence"
+    },
+    "sourceDirectory": {
+      "type": "string",
+      "minLength": 1
+    },
+    "editablePaths": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Files and directories that may change"
+    },
+    "keep": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Behavior, shortcuts and stored formats that must stay"
+    },
+    "identity": {
+      "type": "string",
+      "description": "Existing colors, typefaces, logo or mood, if any"
+    },
+    "acceptedBy": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The person who decides about the appearance"
+    },
+    "restingCostPercent": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "Accepted CPU use of a visible interface at rest, in percent of one core"
+    },
+    "mayUseDesktop": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether windows may open on the operator's own desktop"
+    }
+  }
+}

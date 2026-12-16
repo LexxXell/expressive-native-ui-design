@@ -1,0 +1,21 @@
+[package]
+name = "drift"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT"
+publish = false
+description = "A silent mock of an ambient sound mixer: the worked example of the Expressive Native UI Design scroll."
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["glow", "x11", "default_fonts"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+
+# An own workspace, so that the example also builds inside another repository.
+[workspace]

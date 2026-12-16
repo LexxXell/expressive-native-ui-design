@@ -1,0 +1,75 @@
+{
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/manifest/2.0.0/schema.json",
+  "schemaVersion": "2.0.0",
+  "id": "expressive-native-ui-design",
+  "version": "1.0.0",
+  "title": "Expressive Native UI Design",
+  "description": "Design, build, inspect and measure an expressive native desktop interface: a living interactive scene with light, type and motion that stays usable and draws nothing while hidden.",
+  "authors": [
+    "Patternity"
+  ],
+  "license": "MIT",
+  "type": "Implementation",
+  "categories": [
+    "User Interface Design",
+    "Desktop Applications",
+    "Developer Tools"
+  ],
+  "tags": [
+    "ui-design",
+    "native-ui",
+    "rust",
+    "egui",
+    "eframe",
+    "custom-canvas",
+    "animation",
+    "performance",
+    "visual-inspection"
+  ],
+  "difficulty": "Intermediate",
+  "compatibility": [
+    "Agent Skills format",
+    "Principles and acceptance criteria: any native toolkit",
+    "Recipes and example: Rust 1.95 or later, egui and eframe 0.38 with the glow renderer",
+    "Inspection tools: Linux with X11"
+  ],
+  "maturity": "Experimental",
+  "entrypoints": {
+    "skill": "SKILL.md",
+    "scroll": "SCROLL.md",
+    "agents": "AGENTS.md",
+    "readme": "README.md"
+  },
+  "requirements": "requirements.json",
+  "cover": "assets/cover.svg",
+  "inputs": "inputs.schema.json",
+  "resources": [
+    "references/DESIGN.md",
+    "references/EGUI_RECIPES.md",
+    "references/INSPECTION.md",
+    "references/ACCEPTANCE.md",
+    "references/CASE_STUDY.md",
+    "example/README.md",
+    "example/Cargo.toml",
+    "example/Cargo.lock",
+    "example/rustfmt.toml",
+    "example/src/app.rs",
+    "example/src/controls.rs",
+    "example/src/engine.rs",
+    "example/src/light.rs",
+    "example/src/look.rs",
+    "example/src/main.rs",
+    "example/src/model.rs",
+    "example/src/remote.rs",
+    "example/src/scene.rs",
+    "example/src/tests.rs",
+    "tools/measure.py",
+    "tools/private-display.sh",
+    "tools/xwd2png.py"
+  ],
+  "evidence": [
+    { "path": "evidence/CLAIMS.md", "level": "inspection" },
+    { "path": "evidence/EXAMPLE.md", "level": "real-environment" },
+    { "path": "references/CASE_STUDY.md", "level": "real-environment" }
+  ]
+}

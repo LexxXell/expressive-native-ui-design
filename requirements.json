@@ -1,0 +1,52 @@
+{
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/requirements/1.0.0/schema.json",
+  "schemaVersion": "1.0.0",
+  "operatingSystems": [
+    "any"
+  ],
+  "architectures": [
+    "any"
+  ],
+  "agentCapabilities": [
+    "Read and edit the authorized source code",
+    "Build, start and end the target application",
+    "View images, or hand pictures to a person who does"
+  ],
+  "tools": [
+    {
+      "name": "Toolchain of the target application",
+      "necessity": "required"
+    },
+    {
+      "name": "Rust",
+      "version": "1.95 or later; checked with 1.97.1",
+      "necessity": "conditional",
+      "condition": "For the example, or when the target uses egui"
+    },
+    {
+      "name": "Xvfb, xwd and a window manager such as openbox",
+      "necessity": "conditional",
+      "condition": "For tools/private-display.sh on Linux"
+    },
+    {
+      "name": "Python",
+      "version": "3.9 or later, standard library only; checked with 3.12",
+      "necessity": "conditional",
+      "condition": "For tools/measure.py and tools/xwd2png.py"
+    }
+  ],
+  "network": "optional",
+  "networkNotes": "Only crates.io, for the first build of the example with its locked dependencies. The application, the tools and the documents make no connections.",
+  "hardware": [
+    "A graphics card with a working OpenGL driver for performance measurements; appearance can be checked in software"
+  ],
+  "resources": [
+    "About 1 GB of disk space for building the example"
+  ],
+  "inputs": [
+    "Purpose of the application in one sentence",
+    "Source directory and the files that may change",
+    "Behavior and stored formats that must stay",
+    "Person who accepts the appearance"
+  ]
+}
