@@ -1,6 +1,6 @@
 # Evidence: the example
 
-Observed on 2026-12-16 by the authoring agent. One computer: Linux 7.0, X11 servers without a screen, GeForce RTX 3070 Ti, Rust 1.97.1, egui and eframe
+Observed on 2026-12-16 while this package was written. One computer: Linux 7.0, X11 servers without a screen, GeForce RTX 3070 Ti, Rust 1.97.1, egui and eframe
 0.38.1. The pictures are not included, because packages contain text only; the commands below recreate them.
 
 ## Checks
@@ -12,6 +12,8 @@ Observed on 2026-12-16 by the authoring agent. One computer: Linux 7.0, X11 serv
 | started on an invisible display, all five moods, at rest, 560 x 480, 200 % density, settings window | looked at, whole and enlarged |
 | real pointer events: drag a light, choose a mood, open, close and reopen the settings | worked |
 | hidden and shown with the settings open | both windows disappear and return |
+| `cargo check` for `x86_64-pc-windows-msvc` and `aarch64-apple-darwin` | compiles; never started there |
+| the commands at the end of this page in a fresh checkout | same test result, picture taken, 81 - 82 % in software |
 
 ## What the method found here
 

@@ -88,6 +88,6 @@ If a picture cannot be taken, say so and hand over a build instead of describing
 
 ## Known limitations
 
-The techniques were used in two programs by the same author and agent, one of them the example in this package. Nobody else
+The techniques were used in two programs by the same author, one of them the example in this package. Nobody else
 has reproduced them yet. The measurements come from one computer. See the limits in
 [Evidence](evidence/CLAIMS.md) and [the case study](references/CASE_STUDY.md).

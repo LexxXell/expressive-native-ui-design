@@ -17,7 +17,7 @@ Levels as in the EngiScroll guide. "Case" is ScreenGlow at revision `104eb39` wi
 | winit 0.30 cannot hide windows on Wayland, and does not report covered windows on Windows and Wayland | inspection of the source | winit 0.30.13 |
 | A covered window keeps drawing on compositing X11 desktops | inspection: statement in the report of the case | not repeated here |
 | The same build draws correctly on Windows | Proton only | case; native Windows not judged |
-| The interface appears on macOS | one picture from a virtual Mac | case, later revision; example not built there |
+| The interface appears on macOS | one picture from a virtual Mac | case, later revision; the example was only compiled for it |
 | The appearance of the case is accepted | statement of the owner, 2026-12-16 | case |
 | The appearance of the example is good | **open**: no person has judged it | |
 | The method works for other agents and other projects | **unverified** | see below |
